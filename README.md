@@ -1,7 +1,7 @@
 # fbr Facebook Toolkit
 
 # follow installation 
-# $: git clone https://github.com/Cabdulahi/fbr
+# $: git clone https://github.com/saurabhkashyap12/fbr
 # $: cd fbr
 # $: bash install.sh
 # $: python2 fbr.py
